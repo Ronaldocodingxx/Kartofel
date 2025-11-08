@@ -2,6 +2,60 @@
   "orderBook": {
     "bids": [
       {
+        "id": "Market-1762612692230-0.5999718312105538",
+        "username": "Market",
+        "price": 13.45,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612692277-0.14126792679490285",
+        "username": "Market",
+        "price": 13.45,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612690808-0.038472761920593124",
+        "username": "Market",
+        "price": 13.44,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612691542-0.48432216902524217",
+        "username": "Market",
+        "price": 13.44,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612691995-0.9428388140264001",
+        "username": "Market",
+        "price": 13.44,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612692340-0.3411448206841867",
+        "username": "Market",
+        "price": 13.44,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612692402-0.8335039878645552",
+        "username": "Market",
+        "price": 13.44,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612693649-0.2158403333884582",
+        "username": "Market",
+        "price": 13.44,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612693868-0.15363740105144608",
+        "username": "Market",
+        "price": 13.44,
+        "amount": 2
+      },
+      {
         "id": "Market-1762612201007-0.7712603352288308",
         "username": "Market",
         "price": 13.43,
@@ -78,6 +132,48 @@
         "username": "Market",
         "price": 13.43,
         "amount": 2
+      },
+      {
+        "id": "Market-1762612665118-0.7495958440955741",
+        "username": "Market",
+        "price": 13.43,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612667065-0.17116065278270254",
+        "username": "Market",
+        "price": 13.43,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612667409-0.1307727447746423",
+        "username": "Market",
+        "price": 13.43,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612667455-0.7557576335068483",
+        "username": "Market",
+        "price": 13.43,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612668046-0.3556942205152409",
+        "username": "Market",
+        "price": 13.43,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612690513-0.43273635874760297",
+        "username": "Market",
+        "price": 13.43,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612691277-0.8225848927340478",
+        "username": "Market",
+        "price": 13.43,
+        "amount": 1
       },
       {
         "id": "Market-1762612187946-0.10812806491919646",
@@ -246,6 +342,138 @@
         "username": "Market",
         "price": 13.42,
         "amount": 1
+      },
+      {
+        "id": "Market-1762612664822-0.01730489881341346",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612665195-0.3954725803250372",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612665396-0.7314321349819055",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612665489-0.4389210661829721",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612665552-0.8756648029107774",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612665909-0.7605723706521055",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612666938-0.5220650448069533",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612666985-0.48440194071765896",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612667112-0.9988386073095781",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612667486-0.6783758804324518",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612667703-0.4313585778817357",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612667858-0.024438003253984597",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612667936-0.052086368734991284",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612667982-0.9189067949308345",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612690405-0.4569739266764905",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612690964-0.7421644442287829",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612691091-0.7790753062751363",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612691138-0.6429003472232342",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612691404-0.36573808141029285",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612691683-0.6772143640768258",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612692073-0.934368712455576",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612692433-0.12047811663602936",
+        "username": "Market",
+        "price": 13.42,
+        "amount": 2
       },
       {
         "id": "Market-1762612170523-0.647194927208198",
@@ -477,6 +705,66 @@
       },
       {
         "id": "Market-1762612211641-0.14012281711726327",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612665350-0.20049893460952828",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612665428-0.8573656352489238",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612665769-0.9282118161403414",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612666017-0.7706469791325303",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612666737-0.3622363423450028",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612668107-0.7487020916032103",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612690622-0.6291811870383046",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 2
+      },
+      {
+        "id": "Market-1762612691558-0.9435146908889622",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612691636-0.6362237694633306",
+        "username": "Market",
+        "price": 13.41,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612691917-0.2883057407923504",
         "username": "Market",
         "price": 13.41,
         "amount": 1
@@ -722,361 +1010,31 @@
         "amount": 1
       },
       {
-        "id": "Market-1762612144373-0.09481827932162568",
+        "id": "Market-1762612666781-0.14737798929376655",
         "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612144419-0.9502682848863004",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612144529-0.08398871059377844",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612150493-0.6208537141759538",
-        "username": "Market",
-        "price": 13.39,
+        "price": 13.4,
         "amount": 1
       },
       {
-        "id": "Market-1762612157191-0.3374320710361729",
+        "id": "Market-1762612690762-0.35594926214489075",
         "username": "Market",
-        "price": 13.39,
+        "price": 13.4,
         "amount": 2
       },
       {
-        "id": "Market-1762612157359-0.9531217785044712",
+        "id": "Market-1762612691324-0.5493253560602245",
         "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612157453-0.760616344604274",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612157827-0.9085083644194822",
-        "username": "Market",
-        "price": 13.39,
+        "price": 13.4,
         "amount": 2
       },
       {
-        "id": "Market-1762612157998-0.41934873938256767",
+        "id": "Market-1762612692027-0.8396952279089906",
         "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612162790-0.9513641241665189",
-        "username": "Market",
-        "price": 13.39,
+        "price": 13.4,
         "amount": 2
-      },
-      {
-        "id": "Market-1762612163008-0.1874336216689798",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612166005-0.005372224797668856",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612166067-0.9594064618731124",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612166207-0.8368879920674299",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612166238-0.47845372611899917",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612166364-0.7800570645162068",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612166472-0.2369409059434462",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612166503-0.13808587309218012",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612166597-0.4908277773834471",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612166645-0.3906329931965655",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612166708-0.4321313215979523",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612166864-0.5784416161348107",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612166894-0.9350164439648871",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612167174-0.5260013600935405",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612167204-0.31818491152465267",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612167266-0.17782507945478465",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612167608-0.036898687229410365",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612167656-0.0895741056287025",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612171097-0.12885292613269028",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612171144-0.5926037247223255",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612176168-0.5908763741224841",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612176199-0.42425320213070816",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612176528-0.28951900565313515",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612176621-0.4632037126570141",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612176982-0.11871923501181159",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612177013-0.15691944850631723",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612177091-0.40337695544056795",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612177418-0.5443091102807802",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612177511-0.9061929785290481",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612177589-0.9378533811949663",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612177714-0.8830729202692036",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612177760-0.5846909945525787",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612181353-0.4942950583901282",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612184792-0.8459884310594832",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612184915-0.6152532553036982",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612185007-0.42379873490977604",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612185038-0.9315075080290045",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612185318-0.08529974321605738",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612185349-0.44215623645458835",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612186830-0.04871597658080362",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612186875-0.500672948164623",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612189595-0.37616654377220304",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612189877-0.6985130950098737",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612190347-0.7794101764997414",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612199136-0.6719531869181821",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612205825-0.008258222782163704",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 2
-      },
-      {
-        "id": "Market-1762612211440-0.16826309714171872",
-        "username": "Market",
-        "price": 13.39,
-        "amount": 1
       }
     ],
     "asks": [
-      {
-        "id": "Market-1762612211379-0.5466997513684526",
-        "username": "Market",
-        "price": 13.44,
-        "amount": 1
-      },
-      {
-        "id": "Market-1762612210929-0.5951713231842539",
-        "username": "Market",
-        "price": 13.46,
-        "amount": 1
-      },
       {
         "id": "Market-1762612187838-0.5236687599881586",
         "username": "Market",
@@ -1102,6 +1060,12 @@
         "amount": 2
       },
       {
+        "id": "Market-1762612667488-0.6810705971108417",
+        "username": "Market",
+        "price": 13.47,
+        "amount": 1
+      },
+      {
         "id": "Market-1762612199031-0.35146843776529213",
         "username": "Market",
         "price": 13.48,
@@ -1109,6 +1073,12 @@
       },
       {
         "id": "Market-1762612200805-0.15701410793269255",
+        "username": "Market",
+        "price": 13.48,
+        "amount": 1
+      },
+      {
+        "id": "Market-1762612692278-0.9920802061103695",
         "username": "Market",
         "price": 13.48,
         "amount": 1
@@ -4105,27 +4075,6 @@
   },
   "trades": [
     {
-      "price": 13.27,
-      "amount": 1,
-      "buyer": "Market",
-      "seller": "Market",
-      "timestamp": 1759669360724
-    },
-    {
-      "price": 13.27,
-      "amount": 1,
-      "buyer": "Market",
-      "seller": "Market",
-      "timestamp": 1759669360724
-    },
-    {
-      "price": 13.28,
-      "amount": 1,
-      "buyer": "Market",
-      "seller": "Market",
-      "timestamp": 1759669364473
-    },
-    {
       "price": 13.29,
       "amount": 1,
       "buyer": "Market",
@@ -4803,29 +4752,34 @@
       "buyer": "Market",
       "seller": "Market",
       "timestamp": 1762612211349
+    },
+    {
+      "price": 13.44,
+      "amount": 1,
+      "buyer": "Market",
+      "seller": "Market",
+      "timestamp": 1762612666766
+    },
+    {
+      "price": 13.44,
+      "amount": 1,
+      "buyer": "Market",
+      "seller": "Market",
+      "timestamp": 1762612667128
+    },
+    {
+      "price": 13.46,
+      "amount": 1,
+      "buyer": "Market",
+      "seller": "Market",
+      "timestamp": 1762612692105
     }
   ],
-  "currentPrice": 13.43,
+  "currentPrice": 13.46,
   "totalPotatoes": 5000,
-  "potatoesInCirculation": 13,
+  "potatoesInCirculation": 11,
   "candles": {
     "1m": [
-      {
-        "timestamp": 1759666020000,
-        "open": 10.13,
-        "high": 10.19,
-        "low": 10.13,
-        "close": 10.19,
-        "trades": 38
-      },
-      {
-        "timestamp": 1759666080000,
-        "open": 10.19,
-        "high": 10.26,
-        "low": 10.19,
-        "close": 10.26,
-        "trades": 34
-      },
       {
         "timestamp": 1759666140000,
         "open": 10.26,
@@ -5289,6 +5243,22 @@
         "low": 13.39,
         "close": 13.44,
         "trades": 20
+      },
+      {
+        "timestamp": 1762612200000,
+        "open": 13.44,
+        "high": 13.45,
+        "low": 13.42,
+        "close": 13.43,
+        "trades": 11
+      },
+      {
+        "timestamp": 1762612620000,
+        "open": 13.44,
+        "high": 13.44,
+        "low": 13.44,
+        "close": 13.44,
+        "trades": 2
       }
     ],
     "5m": [
@@ -5411,6 +5381,14 @@
         "low": 13.02,
         "close": 13.44,
         "trades": 33
+      },
+      {
+        "timestamp": 1762612200000,
+        "open": 13.44,
+        "high": 13.45,
+        "low": 13.42,
+        "close": 13.43,
+        "trades": 11
       }
     ],
     "1h": [
@@ -5452,36 +5430,36 @@
   },
   "currentCandle": {
     "1m": {
-      "timestamp": 1762612200000,
-      "open": 13.44,
-      "high": 13.45,
-      "low": 13.42,
-      "close": 13.43,
-      "trades": 11
+      "timestamp": 1762612680000,
+      "open": 13.46,
+      "high": 13.46,
+      "low": 13.46,
+      "close": 13.46,
+      "trades": 1
     },
     "5m": {
-      "timestamp": 1762612200000,
+      "timestamp": 1762612500000,
       "open": 13.44,
-      "high": 13.45,
-      "low": 13.42,
-      "close": 13.43,
-      "trades": 11
+      "high": 13.46,
+      "low": 13.44,
+      "close": 13.46,
+      "trades": 3
     },
     "1h": {
       "timestamp": 1762610400000,
       "open": 13.4,
-      "high": 13.45,
+      "high": 13.46,
       "low": 13.02,
-      "close": 13.43,
-      "trades": 44
+      "close": 13.46,
+      "trades": 47
     },
     "24h": {
       "timestamp": 1762560000000,
       "open": 13.4,
-      "high": 13.45,
+      "high": 13.46,
       "low": 13.02,
-      "close": 13.43,
-      "trades": 44
+      "close": 13.46,
+      "trades": 47
     }
   }
 }
