@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Kartoffel Markt - Login</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0f;
+            color: #e5e7eb;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-container {
+            background: #1a1a24;
+            border-radius: 20px;
+            padding: 48px;
+            width: 420px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            border: 1px solid #2a2a3a;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #9ca3af;
+            margin-bottom: 36px;
+            font-weight: 500;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #9ca3af;
+            font-weight: 600;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            background: #0a0a0f;
+            border: 2px solid #3a3a4a;
+            border-radius: 10px;
+            color: #e5e7eb;
+            font-size: 1em;
+            transition: all 0.2s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #fbbf24;
+            box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.2);
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 12px;
+            transition: all 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            color: #0a0a0f;
+            box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+            font-weight: 700;
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 6px 16px rgba(251, 191, 36, 0.4);
+        }
+
+        .btn-secondary {
+            background: #2a2a3a;
+            color: #e5e7eb;
+        }
+
+        .message {
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .error {
+            background: rgba(239, 68, 68, 0.15);
+            border: 1px solid #ef4444;
+            color: #fca5a5;
+        }
+
+        .success {
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid #10b981;
+            color: #6ee7b7;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .toggle-link {
+            text-align: center;
+            margin-top: 20px;
+            color: #9ca3af;
+        }
+
+        .toggle-link a {
+            color: #fbbf24;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .toggle-link a:hover {
+            text-decoration: underline;
+            color: #f59e0b;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h1>🥔 Potato Market</h1>
+        <p class="subtitle">Online Trading Game</p>
+
+        <div id="message" class="message hidden"></div>
+
+        <!-- Login Form -->
+        <div id="loginForm">
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" id="loginUsername" placeholder="Your username">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="loginPassword" placeholder="Your password">
+            </div>
+            <button class="btn btn-primary" id="loginBtn">Login</button>
+            <div class="toggle-link">
+                No account yet? <a id="showRegister">Register now</a>
+            </div>
+        </div>
+
+        <!-- Register Form -->
+        <div id="registerForm" class="hidden">
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" id="registerUsername" placeholder="Choose a username">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="registerPassword" placeholder="Choose a password">
+            </div>
+            <button class="btn btn-primary" id="registerBtn">Register</button>
+            <div class="toggle-link">
+                Already have an account? <a id="showLogin">Go to Login</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+        const socket = io();
+
+        // UI Elemente
+        const loginForm = document.getElementById('loginForm');
+        const registerForm = document.getElementById('registerForm');
+        const messageDiv = document.getElementById('message');
+
+        // Toggle zwischen Login und Register
+        document.getElementById('showRegister').addEventListener('click', () => {
+            loginForm.classList.add('hidden');
+            registerForm.classList.remove('hidden');
+            hideMessage();
+        });
+
+        document.getElementById('showLogin').addEventListener('click', () => {
+            registerForm.classList.add('hidden');
+            loginForm.classList.remove('hidden');
+            hideMessage();
+        });
+
+        // Nachricht anzeigen
+        function showMessage(text, type) {
+            messageDiv.textContent = text;
+            messageDiv.className = `message ${type}`;
+        }
+
+        function hideMessage() {
+            messageDiv.className = 'message hidden';
+        }
+
+        // Register
+        document.getElementById('registerBtn').addEventListener('click', () => {
+            const username = document.getElementById('registerUsername').value.trim();
+            const password = document.getElementById('registerPassword').value;
+
+            if (!username || !password) {
+                showMessage('Please fill in all fields', 'error');
+                return;
+            }
+
+            socket.emit('register', { username, password });
+        });
+
+        socket.on('registerResult', (result) => {
+            if (result.success) {
+                showMessage('Registration successful!', 'success');
+                setTimeout(() => {
+                    registerForm.classList.add('hidden');
+                    loginForm.classList.remove('hidden');
+                    document.getElementById('loginUsername').value = document.getElementById('registerUsername').value;
+                    hideMessage();
+                }, 1500);
+            } else {
+                showMessage(result.message, 'error');
+            }
+        });
+
+        // Login
+        document.getElementById('loginBtn').addEventListener('click', () => {
+            const username = document.getElementById('loginUsername').value.trim();
+            const password = document.getElementById('loginPassword').value;
+
+            if (!username || !password) {
+                showMessage('Please fill in all fields', 'error');
+                return;
+            }
+
+            socket.emit('login', { username, password });
+        });
+
+        socket.on('loginResult', (result) => {
+            if (result.success) {
+                showMessage('Login successful!', 'success');
+                // Speichere Username und Login-Daten für Game-Seite
+                sessionStorage.setItem('username', result.account.username);
+                sessionStorage.setItem('loginData', JSON.stringify({
+                    username: document.getElementById('loginUsername').value.trim(),
+                    password: document.getElementById('loginPassword').value
+                }));
+                setTimeout(() => {
+                    window.location.href = '/game.html';
+                }, 500);
+            } else {
+                showMessage(result.message, 'error');
+            }
+        });
+
+        // Enter-Taste Support
+        document.getElementById('loginPassword').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') document.getElementById('loginBtn').click();
+        });
+
+        document.getElementById('registerPassword').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') document.getElementById('registerBtn').click();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "MarketMaker": {
+    "username": "MarketMaker",
+    "password": "none",
+    "balance": 110,
+    "holdings": 0,
+    "createdAt": 1759630512111
+  },
+  "Market": {
+    "username": "Market",
+    "password": "bot",
+    "balance": 96224.90620782624,
+    "holdings": 0,
+    "createdAt": 1759630515121
+  },
+  "jih": {
+    "username": "jih",
+    "password": "jih",
+    "balance": 700,
+    "holdings": 10,
+    "createdAt": 1759665659556
+  },
+  "cedric": {
+    "username": "cedric",
+    "password": "Hello",
+    "balance": 1000,
+    "holdings": 0,
+    "createdAt": 1762612134091
+  }
+}

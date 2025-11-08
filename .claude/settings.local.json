@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(del index.html)",
+      "Bash(del aktienmarkt.html)",
+      "Bash(del accounts.json)",
+      "Bash(del gamedata.json)",
+      "Bash(npm start)",
+      "Bash(taskkill:*)",
+      "Bash(timeout:*)",
+      "Bash(powershell:*)",
+      "Bash(del accounts.json gamedata.json)",
+      "Bash(rm:*)",
+      "Bash(cat:*)",
+      "Bash(del:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
